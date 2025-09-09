@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sage Global Foundation — Transforming Communities, Empowering Lives</title>
+  <meta name="description" content="Sage Global Foundation — professional NGO website template for community health and education." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --bg:#f7fbff; --deep:#062b4f; --accent:#1fa2a2; --accent-2:#2f855a; --muted:#6b7280;
+    }
+    body{font-family:'Poppins', 'Roboto', system-ui, sans-serif;background:var(--bg);color:var(--deep);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:0 1rem}
+    /* navbar */
+    nav{backdrop-filter: blur(6px);background: rgba(255,255,255,0.7);}
+    .logo { display:flex; align-items:center; gap:.6rem }
+    /* hero */
+    .hero { min-height:82vh; display:flex; align-items:center; }
+    .hero-figure{border-radius:14px; overflow:hidden; box-shadow:0 18px 40px rgba(2,6,23,0.12)}
+    /* cards */
+    .card { background:white; border-radius:12px; padding:1.25rem; box-shadow:0 8px 22px rgba(2,6,23,0.06)}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-radius:10px;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white}
+    .btn-ghost{border:1px solid rgba(15,23,36,0.06);background:white}
+    /* impact counters */
+    .stat { text-align:center }
+
+    /* subtle fade/slide animations */
+    .reveal{opacity:0;transform:translateY(18px);transition:all .7s cubic-bezier(.2,.9,.3,1)}
+    .reveal.show{opacity:1;transform:translateY(0)}
+
+    /* responsive tweaks */
+    @media (max-width:768px){ .hero{min-height:70vh} .desktop-only{display:none} }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 shadow-sm">
+    <nav class="container flex items-center justify-between py-4">
+      <div class="logo">
+        <!-- sophisticated SVG logo -->
+        <div style="width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 8px 20px rgba(47,133,90,0.18)">
+          <svg width="28" height="28" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+            <path d="M20 36c8-20 28-26 36-12" stroke="white" stroke-width="3" stroke-linecap="round" fill="none" />
+            <path d="M30 26c0 6 8 6 8 0" stroke="white" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <div style="font-weight:700">Sage Global</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Community Health & Education</div>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-700">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#impact">Impact</a>
+        <a href="#involved">Get Involved</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="hidden md:flex gap-3">
+        <a href="#involved" class="btn btn-primary">Volunteer</a>
+        <a href="#contact" class="btn btn-ghost">Contact</a>
+      </div>
+
+      <!-- mobile menu trigger -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="p-2 rounded-lg border"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 6h18M3 12h18M3 18h18" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </div>
+    </nav>
+    <!-- mobile menu (simple) -->
+    <div id="mobileMenu" class="hidden bg-white/95 border-t">
+      <div class="container py-4 flex flex-col gap-3">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#impact">Impact</a>
+        <a href="#involved">Get Involved</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="pb-12">
+    <section class="hero">
+      <div class="container grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="reveal" style="max-width:640px">
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Transforming Communities, <span style="background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;color:transparent">Empowering Lives</span></h1>
+            <p class="mt-4 text-slate-700">Sage Global Foundation partners with hospitals, schools, and community leaders to deliver sustainable health and education programs. We train volunteers, run data-driven outreach, and publish transparent impact reports.</p>
+            <div class="mt-6 flex gap-3">
+              <a href="#involved" class="btn btn-primary">Get Involved</a>
+              <a href="#programs" class="btn btn-ghost">Explore Programs</a>
+            </div>
+            <div class="mt-6 text-sm text-muted text-slate-500">Trusted by partners: <span style="font-weight:600">Ikeja General • Hope Clinic • Global Schools Network</span></div>
+          </div>
+        </div>
+        <div class="desktop-only">
+          <div class="hero-figure">
+            <img src="https://images.unsplash.com/photo-1584467735877-2c3c5a6c3f9f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Hero" style="width:100%;height:100%;object-fit:cover;display:block;min-height:360px">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mt-12">
+      <div class="container grid md:grid-cols-2 gap-8 items-center">
+        <div class="reveal card">
+          <h2 class="text-2xl font-bold">About Sage Global</h2>
+          <p class="mt-3 text-slate-700">We combine local knowledge with modern program design. Our volunteers undergo training before deployment, and each outreach is measured for impact so we can iterate and scale what works.</p>
+          <ul class="mt-4 grid grid-cols-1 gap-2 text-sm text-slate-600">
+            <li>• Evidence-based health workshops</li>
+            <li>• Hospital companion & patient education programs</li>
+            <li>• School lessons & mentorship</li>
+          </ul>
+          <div class="mt-4 flex gap-3">
+            <a href="#programs" class="btn btn-primary">See Programs</a>
+            <a href="#impact" class="btn btn-ghost">View Impact</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="grid grid-cols-2 gap-3">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="About 1" class="rounded-lg shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="About 2" class="rounded-lg shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="About 3" class="rounded-lg shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1532635246-7f1c5d6fa2bd?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="About 4" class="rounded-lg shadow-sm" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="mt-16">
+      <div class="container">
+        <h2 class="text-2xl font-bold">Our Programs</h2>
+        <p class="text-slate-600 mt-2">Focused, measurable programs that improve health outcomes and educational access.</p>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <div class="card reveal">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white">📚</div>
+              <div>
+                <h4 class="font-semibold">Education & Mentorship</h4>
+                <p class="text-sm text-slate-600 mt-1">After-school lessons, mentorship, and scholarship support for under-resourced students.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;color:white">⚕️</div>
+              <div>
+                <h4 class="font-semibold">Hospital Outreach</h4>
+                <p class="text-sm text-slate-600 mt-1">Volunteer companions, patient education, and clinic support to improve patient experience.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card reveal">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#5eead4);display:flex;align-items:center;justify-content:center;color:white">🤝</div>
+              <div>
+                <h4 class="font-semibold">Community Health</h4>
+                <p class="text-sm text-slate-600 mt-1">Mass awareness campaigns, vaccination support, and hygiene workshops co-designed with locals.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact" class="mt-16">
+      <div class="container">
+        <h2 class="text-2xl font-bold">Impact</h2>
+        <p class="text-slate-600 mt-2">Transparent numbers, real stories — updated regularly.</p>
+        <div class="mt-6 grid md:grid-cols-4 gap-6">
+          <div class="card stat reveal">
+            <div style="font-size:28px;font-weight:800;color:var(--accent)"><span data-target="12000">0</span>+</div>
+            <div class="text-sm text-slate-600 mt-1">People Helped</div>
+          </div>
+          <div class="card stat reveal">
+            <div style="font-size:28px;font-weight:800;color:var(--accent-2)"><span data-target="650">0</span>+</div>
+            <div class="text-sm text-slate-600 mt-1">Active Volunteers</div>
+          </div>
+          <div class="card stat reveal">
+            <div style="font-size:28px;font-weight:800;color:#ea580c"><span data-target="45">0</span>+</div>
+            <div class="text-sm text-slate-600 mt-1">Partner Clinics</div>
+          </div>
+          <div class="card stat reveal">
+            <div style="font-size:28px;font-weight:800;color:#0ea5c9"><span data-target="8">0</span> yrs</div>
+            <div class="text-sm text-slate-600 mt-1">Operating</div>
+          </div>
+        </div>
+        <div class="mt-8 card reveal">
+          <h4 class="font-semibold">Featured Story</h4>
+          <p class="text-slate-700 mt-2">"In partnership with Sage Global, our clinic reduced default rates by 40% through targeted patient education and volunteer support." — Dr. A. Okoye, Hope Clinic</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Involved / Volunteer form -->
+    <section id="involved" class="mt-16">
+      <div class="container grid md:grid-cols-2 gap-8 items-start">
+        <div class="reveal">
+          <h2 class="text-2xl font-bold">Get Involved</h2>
+          <p class="text-slate-600 mt-2">Join our volunteer community — training is provided.</p>
+          <div class="mt-6 card">
+            <form id="volForm2">
+              <div class="grid md:grid-cols-2 gap-3">
+                <input name="name" placeholder="Full name" class="rounded-lg border px-3 py-2" required />
+                <input name="email" type="email" placeholder="Email" class="rounded-lg border px-3 py-2" required />
+                <input name="phone" placeholder="Phone" class="rounded-lg border px-3 py-2" />
+                <input name="location" placeholder="City" class="rounded-lg border px-3 py-2" />
+              </div>
+              <textarea name="why" placeholder="Why do you want to volunteer?" class="w-full rounded-lg border px-3 py-2 mt-3"></textarea>
+              <div class="mt-4 flex gap-3">
+                <button type="submit" class="btn btn-primary">Sign Up to Volunteer</button>
+                <button type="button" id="saveSample" class="btn btn-ghost">Save Locally</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="card">
+            <h4 class="font-semibold">Why volunteer with Sage Global?</h4>
+            <ul class="mt-3 text-slate-600 list-disc pl-5">
+              <li>Structured training & mentorship</li>
+              <li>Meaningful, measurable work</li>
+              <li>Reference letters & certificates</li>
+            </ul>
+            <div class="mt-4">
+              <h5 class="font-semibold">Contact</h5>
+              <p class="text-slate-600 mt-2">hello@sageglobal.org</p>
+              <p class="text-slate-500 text-sm mt-2">We respond within 48 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mt-16 mb-20">
+      <div class="container grid md:grid-cols-2 gap-8">
+        <div class="reveal card">
+          <h3 class="text-xl font-bold">Contact Us</h3>
+          <p class="text-slate-600 mt-2">For partnerships, media, or volunteering enquiries, reach out using the form.</p>
+          <form id="contactForm2" class="mt-4">
+            <input name="name" placeholder="Full name" class="rounded-lg border px-3 py-2 w-full" required />
+            <input name="email" type="email" placeholder="Email" class="rounded-lg border px-3 py-2 w-full mt-3" required />
+            <textarea name="message" placeholder="Message" class="w-full rounded-lg border px-3 py-2 mt-3" required></textarea>
+            <div class="mt-3"><button class="btn btn-primary" type="submit">Send Message</button></div>
+          </form>
+        </div>
+        <div class="reveal">
+          <div class="card">
+            <h4 class="font-semibold">Head Office</h4>
+            <p class="text-slate-600 mt-2">123 Olive St, Lagos • +234 800 000 000</p>
+            <div class="mt-4">
+              <!-- placeholder map image for authenticity -->
+              <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=1000&auto=format&fit=crop&s=placeholder" alt="map" class="rounded-lg shadow-sm" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t">
+    <div class="container py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <div style="font-weight:700">Sage Global</div>
+        <div style="font-size:12px;color:var(--muted)">Community Health & Education</div>
+      </div>
+      <div class="text-sm text-slate-600">© <span id="year"></span> Sage Global Foundation — All rights reserved.</div>
+      <div class="flex gap-3">
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small utilities: reveal on scroll, counters, mobile menu
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', ()=> { mobileMenu.classList.toggle('hidden'); });
+
+    // reveal elements
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, {threshold:0.12});
+    revealEls.forEach(el=>io.observe(el));
+
+    // animated counters
+    function animateCounter(el, target, duration=1600){ const start = 0; const diff = target - start; const startTime = performance.now(); function step(now){ const t = Math.min(1,(now-startTime)/duration); el.textContent = Math.floor(start + diff * (--t * t * t + 1)); if(t<1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    }
+    document.querySelectorAll('[data-target]').forEach(node=>{ const t = Number(node.getAttribute('data-target'))||0; const obs = new IntersectionObserver((entries)=>{ if(entries[0].isIntersecting){ animateCounter(node,t); obs.disconnect(); } }); obs.observe(node);
+    });
+
+    // local save for volunteer form
+    const volForm = document.getElementById('volForm2');
+    volForm?.addEventListener('submit', e=>{ e.preventDefault(); alert('Thanks! Your volunteer application was recorded (demo).'); e.target.reset(); });
+    document.getElementById('saveSample')?.addEventListener('click', ()=>{ const data = Object.fromEntries(new FormData(volForm).entries()); localStorage.setItem('sage_vol_sample', JSON.stringify(data)); alert('Saved locally — you can export this later.'); });
+
+    // contact form demo
+    document.getElementById('contactForm2')?.addEventListener('submit', e=>{ e.preventDefault(); alert('Message recorded (demo). We will contact you soon.'); e.target.reset(); });
+
+  </script>
+</body>
+</html>
+
